@@ -1,0 +1,12 @@
+{
+  "name": "conflict-flow",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter @conflict-flow/web --filter @conflict-flow/api dev",
+    "dev:web": "pnpm --filter @conflict-flow/web dev",
+    "dev:api": "pnpm --filter @conflict-flow/api dev",
+    "build": "pnpm run -r build",
+    "lint": "pnpm run -r lint"
+  },
+  "packageManager": "pnpm@10.32.1"
+}
